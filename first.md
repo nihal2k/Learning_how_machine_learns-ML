@@ -36,6 +36,19 @@ in this process machine draws a line or a curve most logical and correct way tha
 Example : House price SS
 
 
+# Unsupervised Learning
+
+For this machine will not get correct answers like supervised, here we will give machine many data , and machine will decide what
+to do with the data. This data is called unlabeled data.
+So in supervised we get x input y output , correct output
+in unsupervised we get x inputs and no correct y outputs. machine think of something of the data
+>> Clustering data algorithm : it make group/cluster of data
+Algorithm figure out on it own without supervision !
+<img width="1092" height="552" alt="Screenshot 2026-12-01 at 12 08 47 AM" src="https://github.com/user-attachments/assets/3e1bd8d8-b0b9-48ce-986f-b278ba60a81f" />
+
+
+I give machine many types of DNA data and ask machine can you find similarities on your own? {Taking data without label}
+<img width="1093" height="548" alt="Screenshot 2026-12-01 at 12 14 27 AM" src="https://github.com/user-attachments/assets/df4958b5-291b-43c2-9e32-e7ccbb8a5499" />
 
 
 
